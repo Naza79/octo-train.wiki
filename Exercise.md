@@ -4,7 +4,7 @@
 ## Task
 ### Prerequisites
 1. Allow Chowdeck use your location. 
-2. You must sign up
+2. You must [sign up](https://github.com/Naza79/octo-train.wiki.git)
 3. Set location manually or click on "Use your current location" to input your location. This will help the app suggest food vendors near you.
 ### Steps
  1. Click on "Restruants"
