@@ -4,6 +4,9 @@
 ## How to order Food on Chowdeck
 ### Prerequisites
 1. Allow Chowdeck use your location. 
+
+![image](https://github.com/user-attachments/assets/6d724af7-d4aa-4f32-80e3-db8b2f165831)
+
 2. You must [sign up](https://github.com/Naza79/octo-train.wiki.git)
 3. Set location manually or click on "Use your current location" to automatically input your live location. This will help the app suggest food vendors near you.
 ### Steps
